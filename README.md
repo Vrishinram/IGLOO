@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:312E81,100:38BDF8&height=210&section=header&text=IGLOO&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Intelligent%20Gated-Community%20Living%20%26%20Operations%20Orchestrator&descAlignY=58&descSize=16" width="100%" alt="IGLOO Banner"/>
+<img src="docs/banner.svg" width="100%" alt="IGLOO Banner"/>
 
 <p>
   <strong>A modern full-stack PWA for gated-community management — featuring dual-tier AI maintenance triage, transparent society treasury tracking, QR visitor gate passes, and 4-role RBAC with one-click demo access.</strong>
@@ -145,6 +145,6 @@ IGLOO/
   <a href="https://portfolio-vrishinrams-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:312E81,100:38BDF8&height=90&section=footer" width="100%" alt="Footer Wave"/>
+<img src="docs/footer.svg" width="100%" alt="Footer Wave"/>
 
 </div>
